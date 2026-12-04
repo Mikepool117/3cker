@@ -1,2 +1,2 @@
 # 3cker
-Pronounced "Tracker" we 
+Pronounced "Tracker"
